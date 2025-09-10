@@ -1,0 +1,48 @@
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', 'Poppins', sans-serif;
+}
+.bg-light{
+  background-color: black !important;
+}
+.navbar {
+  background-color: black !important;
+}
+.logo{
+  width: 100px;
+  height: 40px;
+  object-fit: contain;
+}
+.nav-link {
+  color: white !important;
+}
+.my_btn{
+  border: none;
+  padding: 0.7rem 1.4rem;
+  
+  font-weight: 600;
+  cursor: pointer;
+   background-color: orange !important;
+   color:black !important;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.navbar a{
+  color:black !important;
+
+}
+.btn{
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0px !important;
+  padding: 7px 20px;
+}
+.btn-warning{
+  background-color: orange !important;
+ 
+ 
+}

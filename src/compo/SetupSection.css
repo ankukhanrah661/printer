@@ -1,0 +1,137 @@
+.setup-section {
+  padding: 2.5rem 1rem;
+  display: flex;
+  justify-content: center;
+  background: #f6f8fb;
+}
+
+.setup-card {
+  display: flex;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(16, 24, 40, 0.08);
+  max-width: 1100px;
+  width: 100%;
+  align-items: stretch;
+  overflow: visible;
+}
+
+/* IMAGE */
+.setup-image {
+  flex: 1 1 45%;
+  min-width: 0;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.setup-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* CONTENT */
+.setup-content {
+  flex: 1 1 55%;
+  padding: 2rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.setup-content h2 {
+  color: #1d4ed8;
+  font-size: 1.7rem;
+  margin: 0 0 0.75rem 0;
+}
+
+.setup-content p {
+  color: #444;
+  line-height: 1.6;
+  margin: 0 0 1rem 0;
+}
+
+.setup-content ul {
+  margin: 0 0 1.5rem 1.2rem;
+  color: #333;
+}
+
+.setup-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn.primary {
+  background: black;
+  color: #fff !important;
+}
+
+.btn.primary:hover { transform: translateY(-3px); }
+
+.btn.secondary {
+  background: orange;
+  color: #000000;
+}
+
+.btn.secondary:hover { transform: translateY(-3px); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .setup-card {
+    flex-direction: column;
+  }
+
+  .setup-image {
+    order: 1;
+    width: 100%;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .setup-content {
+    order: 2;
+    padding: 1.25rem;
+  }
+
+  .setup-content h2 { font-size: 1.4rem; }
+  .setup-content p { font-size: 0.95rem; }
+  .setup-buttons { justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .setup-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .setup-buttons {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 0.75rem;
+  }
+
+  .setup-content p { font-size: 0.95rem; }
+}
