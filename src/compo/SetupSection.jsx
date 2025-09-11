@@ -8,7 +8,7 @@ const SetupSection = () => {
         {/* Left side - Image */}
         <div className="setup-image">
           <img
-            src="https://printerimg.netlify.app/side-view-printer-desk-office_23-2149628827.jpg"
+            src="https://support-printers.netlify.app/img/side-view-printer-desk-office_23-2149628827.jpg"
             alt="Printer"
           />
         </div>
@@ -31,7 +31,9 @@ const SetupSection = () => {
           </ul>
 
           <div className="setup-buttons">
-            <a href="tel:+1-888-796-9007" className="btn primary">Printer Setup</a>
+            <button className="btn primary" onClick={()=>{
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}>Printer Setup</button>
             <a href="tel:+1-888-796-9007" className="btn secondary">More Support</a>
           </div>
         </div>

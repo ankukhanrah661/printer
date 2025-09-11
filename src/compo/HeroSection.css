@@ -1,6 +1,6 @@
 .hero {
   min-height: 100vh;
-  background: url("https://printerimg.netlify.app/desk-printer.jpg") no-repeat center center/cover;
+  background: url("https://support-printers.netlify.app/img/desk-printer.jpg") no-repeat center center/cover;
   display: flex;
   justify-content: center;
   align-items: center;

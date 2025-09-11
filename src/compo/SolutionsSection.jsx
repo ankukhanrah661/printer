@@ -4,17 +4,17 @@ import "./SolutionsSection.css";
 const solutions = [
   {
     title: "Instant Support for Laptops & Printers",
-    img: "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+    img: "https://support-printers.netlify.app/img/photo-1521791136064-7986c2920216.jpeg",
     btn: "Contact us to Install & Setup",
   },
   {
     title: "How to Print, Scan & Fax",
-    img: "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    img: "https://support-printers.netlify.app/img/photo-1519389950473-47ba0277781c.jpeg",
     btn: "Contact us to Fix Printer",
   },
   {
     title: "Printer Offline or Job Stuck",
-    img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+    img: "https://support-printers.netlify.app/img/photo-1522071820081-009f0129c71c.jpeg",
     btn: "Contact us for Printer Help",
   },
 ];

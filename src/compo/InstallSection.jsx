@@ -37,7 +37,7 @@ const InstallSection = () => {
 
         <div className="install-image">
           <img
-            src="https://printerimg.netlify.app/e8863dda-ef0e-41b8-903f-2f8e17afc599Printer%20Installation%20Services%20in%20Coimbatore.webp"
+            src="https://support-printers.netlify.app/img/e8863dda-ef0e-41b8-903f-2f8e17afc599Printer%20Installation%20Services%20in%20Coimbatore.webp"
             alt="Printer installation service"
           />
         </div>

@@ -1,60 +1,62 @@
 import React, { useState } from "react";
 import emailjs from "@emailjs/browser";
 import "./HeroSection.css";
+import { useHistory } from "react-router-dom/cjs/react-router-dom.min";
 
 const brands = [
-  { name: "HP", logo: "https://printerimg.netlify.app/HP_logo_630x630.png" },
-  { name: "Brother", logo: "https://printerimg.netlify.app/Brother-Logo.png" },
-  { name: "Canon", logo: "https://printerimg.netlify.app/logo_01.png" },
-  { name: "Epson", logo: "https://printerimg.netlify.app/Epson-Logo.png" },
+  { name: "HP", logo: "https://support-printers.netlify.app/img/HP_logo_630x630.png" , link:"/hp/search" },
+  { name: "Brother", logo: "https://support-printers.netlify.app/img/Brother-Logo.png" , link:"/brother/search" },
+  { name: "Canon", logo: "https://support-printers.netlify.app/img/logo_01.png" , link:"/canon/search" },
+  { name: "Epson", logo: "https://support-printers.netlify.app/img/Epson-Logo.png" , link:"/epson/search" },
 ];
 
 const HeroSection = () => {
-  const [showPopup, setShowPopup] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    driver: "",
-    phone: "",
-    address: "",
-  });
+const his=  useHistory()
+  // const [showPopup, setShowPopup] = useState(false);
+  // const [loading, setLoading] = useState(false);
+  // const [formData, setFormData] = useState({
+  //   name: "",
+  //   email: "",
+  //   driver: "",
+  //   phone: "",
+  //   address: "",
+  // });
 
   // handle input change
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
-  };
+  // const handleChange = (e) => {
+  //   setFormData({ ...formData, [e.target.name]: e.target.value });
+  // };
 
   // send email
-  const sendEmail = (e) => {
-    e.preventDefault();
-    setLoading(true);
+  // const sendEmail = (e) => {
+  //   e.preventDefault();
+  //   setLoading(true);
 
-    emailjs
-      .send(
+  //   emailjs
+  //     .send(
         
-         "service_pda5sg8",     // replace with EmailJS Service ID
-      "template_837omcg",    // replace with EmailJS Template ID
-      formData,
-        "TfJTG09U1Vw5CJzlL"
-      )
-      .then(
-        () => {
-          // simulate loading for 5 sec before error redirect
-          setTimeout(() => {
+  //        "service_pda5sg8",     // replace with EmailJS Service ID
+  //     "template_837omcg",    // replace with EmailJS Template ID
+  //     formData,
+  //       "TfJTG09U1Vw5CJzlL"
+  //     )
+  //     .then(
+  //       () => {
+  //         // simulate loading for 5 sec before error redirect
+  //         setTimeout(() => {
            
-            window.location.href = "/driver-error";
-          }, 5000);
-        },
-        (error) => {
-          console.error("FAILED...", error);
-          setTimeout(() => {
+  //           window.location.href = "/driver-error";
+  //         }, 5000);
+  //       },
+  //       (error) => {
+  //         console.error("FAILED...", error);
+  //         setTimeout(() => {
            
-            window.location.href = "/driver-error";
-          }, 5000);
-        }
-      );
-  };
+  //           window.location.href = "/driver-error";
+  //         }, 5000);
+  //       }
+  //     );
+  // };
 
   return (
     <>
@@ -72,9 +74,9 @@ const HeroSection = () => {
                 </div>
                 <button
                   className="btn btn-warning btn-block py-2"
-                  onClick={() => setShowPopup(true)}
+                  onClick={() => his.push(brand.link)}
                 >
-                  Download Driver
+                  Printer Setup
                 </button>
               </div>
             ))}
@@ -85,12 +87,12 @@ const HeroSection = () => {
       <section className="help-section">
         <h2 className="help-title">Need Help For Printer & Scanner</h2>
         <a href="tel:+1-888-796-9007" className="help-btn">
-          Click For Instant Assistance
+        <i class="fa fa-phone"></i>  Call For Instant Assistance
         </a>
       </section>
 
       {/* Popup */}
-      {showPopup && (
+      {/* {showPopup && (
         <div className="popup-overlay">
           <div className="popup">
             
@@ -157,7 +159,7 @@ const HeroSection = () => {
             )}
           </div>
         </div>
-      )}
+      )} */}
     </>
   );
 };
