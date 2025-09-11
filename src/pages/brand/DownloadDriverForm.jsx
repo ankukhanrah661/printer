@@ -1,11 +1,15 @@
 import React, { useState } from "react";
 import "./DownloadDriverForm.css";
 import emailjs from "@emailjs/browser";
+import { useEffect } from "react";
 
 const DownloadDriverForm = ({ brand, image }) => {
   const [showPopup, setShowPopup] = useState(false);
   const [loading, setLoading] = useState(false);
-
+useEffect(() => {
+        // 👇️ scroll to top on page load
+        window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+      }, []);
   const [formData, setFormData] = useState({
     printerModel: "",
     email: "",

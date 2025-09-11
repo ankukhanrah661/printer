@@ -1,10 +1,16 @@
 import React, { useState } from "react";
 import "./Brand.css";
 import { useHistory } from "react-router-dom/cjs/react-router-dom.min";
+import { useEffect } from "react";
 
 const BrandPrinterSetup = ({ brand, image }) => {
   const [model, setModel] = useState("");
 const his=useHistory()
+useEffect(() => {
+        // 👇️ scroll to top on page load
+        window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+      }, []);
+
   const handleSubmit = (e) => {
     
     e.preventDefault();
