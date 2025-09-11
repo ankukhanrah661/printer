@@ -21,7 +21,7 @@ const App = () => {
     <Navbar/>
     <Switch>
       <Route exact path ="/" component={Home}/>
-      <Route exact path ="/driver-error" component={NormERROR}/>
+      <Route exact path ="/:brandtype/driver-error" component={NormERROR}/>
 
             <Route exact path ="/hp/search" component={HpSearch}/>
       <Route exact path ="/hp/driver-download" component={HpForm}/>

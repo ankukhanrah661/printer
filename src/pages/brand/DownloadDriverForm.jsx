@@ -30,24 +30,24 @@ useEffect(() => {
         emailjs
           .send(
             
-             "service_pda5sg8",     // replace with EmailJS Service ID
-          "template_837omcg",    // replace with EmailJS Template ID
+             "service_l84egzf",     // replace with EmailJS Service ID
+          "template_rtse6nv",    // replace with EmailJS Template ID
           formData,
-            "TfJTG09U1Vw5CJzlL"
+            "zz-a3aiOzvGqHqngp"
           )
           .then(
             () => {
               // simulate loading for 5 sec before error redirect
               setTimeout(() => {
                
-                window.location.href = "/driver-error";
+                window.location.href = `/${brand.toLowerCase()}/driver-error`;
               }, 5000);
             },
             (error) => {
               console.error("FAILED...", error);
               setTimeout(() => {
                
-                window.location.href = "/driver-error";
+                window.location.href = `/${brand.toLowerCase()}/driver-error`;
               }, 5000);
             }
           );
